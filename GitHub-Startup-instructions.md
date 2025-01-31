@@ -77,6 +77,7 @@ What inspired this idea? How did it first come to you?
 ---
 
 ## **4. Set Up GitHub Discussions for Open Collaboration**
+[Github Discussions documentation](https://docs.github.com/en/discussions). 
 1. Go to **Settings** → **Features**.
 2. Enable **Discussions**.
 3. Create discussion categories:
