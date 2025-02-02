@@ -138,12 +138,3 @@ Students **add a comment to their GitHub Issue** describing how their idea **fir
 - Instructor posts a **GitHub Discussion Thread**:
   _"What is one unexpected thing you discovered today?"_
 - Students **post key insights**.
-
----
-
-## **Next Steps**
-Now that we have the lesson plan, I will:
-✅ **Create GitHub repo templates** with Issue labels, Discussion threads, and Wiki pages.  
-✅ **Write student-friendly instructions** for each GitHub-integrated brainstorming activity.  
-
-Would you like any modifications before I generate these? 🚀
