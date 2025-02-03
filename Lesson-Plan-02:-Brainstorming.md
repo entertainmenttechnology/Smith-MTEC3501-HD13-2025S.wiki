@@ -4,6 +4,11 @@
 **Class Session:** #2 (Conducted on Zoom)  
 **Duration:** 1.5 – 2 hours  
 
+**NoteBookLM** - 
+* Introduce it by playing the deep dive about this speculation topic.  
+* At the end of the day we will take each student's completed proposal and place them into a new NotebookLM session.  
+* Perhaps we do this about 15 minutes before the end of class and then we listen to it.  
+
 ### **Objective**  
 By the end of this session, students will:
 - Set up and connect to the **GitHub repository**.
