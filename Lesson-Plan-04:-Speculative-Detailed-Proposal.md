@@ -37,6 +37,79 @@ By the end of today’s session, students will:
 - **Fill Out an Issue that describes detailed speculative Issue.
   - [Instructions for how to submit the proposal issue on GitHub](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/04_Detailed_Speculative_Proposal/01-Filling_Out_Speculative_Proposal_issue.md). 
   - Show David B Student [Proposal](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/projects/David-Student/DBStudent-Clamorous%20ELF%20Detailed%20Speculative%20Proposal.md)
+
+# **Class Activity: Proposal Feedback Session**
+
+## **Objective**
+This activity is designed to encourage **collaborative feedback** and **iterative refinement** of student proposals. Each student will **review and comment** on every proposal using structured brainstorming techniques.
+
+---
+
+## **Activity Instructions**
+
+### **Step 1: Access the Class Repository**
+1. **Log in to GitHub** at [GitHub.com](https://github.com).
+2. Navigate to the **MTEC4502 Repository**:  
+   🔗 [MTEC4502 Repository](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S)
+3. Click on the **“Issues”** tab.
+4. Find the **Speculative Detailed Proposal** issues created by your classmates.
+
+---
+
+### **Step 2: Review Each Proposal**
+1. Click on a proposal issue.
+2. Carefully read the student’s proposal, considering their:
+   - **Core Concept**
+   - **User Experience**
+   - **Technology & Systems**
+   - **Expected Impact**
+   - **Scalability Plan**
+3. Think critically about potential improvements, strengths, and challenges.
+
+---
+
+### **Step 3: Provide Structured Feedback**
+Each student must **comment on every proposal** using one of the brainstorming techniques below. **Label** your comment with the technique you are using.
+
+#### **Brainstorming Techniques for Feedback**
+- **“Yes, And…”** – Build on the idea positively by extending it.
+- **“What If…”** – Propose a speculative scenario to expand the concept.
+- **“Kill the Idea”** – Challenge a core assumption to strengthen it.
+- **“Forced Juxtaposition”** – Introduce an unrelated concept to inspire new connections.
+- **“Reverse the Perspective”** – Look at the project from a completely different angle.
+
+**Example Comment Format:**
+```markdown
+### 🔹 What If…
+What if this project incorporated an adaptive AI that adjusts based on user behavior? This could create a more dynamic experience and engage different types of users.
+```
+
+---
+
+### **Step 4: Submit Your Comment**
+1. Scroll to the bottom of the proposal issue.
+2. Click in the **comment box**.
+3. Write your structured feedback using one of the brainstorming techniques.
+4. Click **"Comment"** to submit your feedback.
+
+---
+
+### **Step 5: Reflect on Received Feedback**
+1. Return to **your own proposal issue**.
+2. Read all the comments left by your classmates.
+3. **Reply to at least one comment**, acknowledging suggestions or asking follow-up questions.
+4. Begin **refining your proposal** based on the feedback received.
+
+---
+
+### **Outcome**
+By the end of this session, every student will:
+✅ Have provided feedback on **all proposals**.
+✅ Have received diverse perspectives on **their own proposal**.
+✅ Have a foundation to **refine and iterate** on their speculative design.
+
+🚀 **Use this feedback to enhance your project and iterate towards a stronger proposal!**
+
 - **Roundtable Discussion (1 min per student):**  
   - What’s the **biggest challenge** in your proposal?  
   - Did you struggle to define the **Climax vs. Prototype Plan**?  
