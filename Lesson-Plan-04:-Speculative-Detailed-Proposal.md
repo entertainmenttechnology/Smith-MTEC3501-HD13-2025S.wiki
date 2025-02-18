@@ -34,20 +34,25 @@ By the end of today’s session, students will:
 
 ## 🕒 Lesson Breakdown  
 ### **11:30 – 11:40 | Zoom Check-In & Orientation (10 min)**  
+
+### **11:40 – 12:00 | Fill in Issue Card Speculative Detailed PRoposal**  
+
 - **Fill Out an Issue that describes detailed speculative Issue.
   - [Instructions for how to submit the proposal issue on GitHub](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/04_Detailed_Speculative_Proposal/01-Filling_Out_Speculative_Proposal_issue.md). 
   - Show David B Student [Proposal](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/projects/David-Student/DBStudent-Clamorous%20ELF%20Detailed%20Speculative%20Proposal.md)
 
-# **Class Activity: Proposal Feedback Session**
+### **12:00 - 12:20 | Class Discussion about their proposal.  What did they find out? What are they missing?
 
-## **Objective**
+### **Class Activity: Proposal Feedback Session**
+
+#### **Objective**
 This activity is designed to encourage **collaborative feedback** and **iterative refinement** of student proposals. Each student will **review and comment** on every proposal using structured brainstorming techniques.
 
 ---
 
-## **Activity Instructions**
+#### **Activity Instructions**
 
-### **Step 1: Access the Class Repository**
+##### **Step 1: Access the Class Repository**
 1. **Log in to GitHub** at [GitHub.com](https://github.com).
 2. Navigate to the **MTEC4502 Repository**:  
    🔗 [MTEC4502 Repository](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S)
@@ -56,7 +61,7 @@ This activity is designed to encourage **collaborative feedback** and **iterativ
 
 ---
 
-### **Step 2: Review Each Proposal**
+##### **Step 2: Review Each Proposal**
 1. Click on a proposal issue.
 2. Carefully read the student’s proposal, considering their:
    - **Core Concept**
@@ -68,10 +73,10 @@ This activity is designed to encourage **collaborative feedback** and **iterativ
 
 ---
 
-### **Step 3: Provide Structured Feedback**
+##### **Step 3: Provide Structured Feedback**
 Each student must **comment on every proposal** using one of the brainstorming techniques below. **Label** your comment with the technique you are using.
 
-#### **Brainstorming Techniques for Feedback**
+###### **Brainstorming Techniques for Feedback**
 - **“Yes, And…”** – Build on the idea positively by extending it.
 - **“What If…”** – Propose a speculative scenario to expand the concept.
 - **“Kill the Idea”** – Challenge a core assumption to strengthen it.
@@ -80,13 +85,12 @@ Each student must **comment on every proposal** using one of the brainstorming t
 
 **Example Comment Format:**
 ```markdown
-### 🔹 What If…
+##### 🔹 What If…
 What if this project incorporated an adaptive AI that adjusts based on user behavior? This could create a more dynamic experience and engage different types of users.
 ```
-
 ---
 
-### **Step 4: Submit Your Comment**
+#### **Step 4: Submit Your Comment**
 1. Scroll to the bottom of the proposal issue.
 2. Click in the **comment box**.
 3. Write your structured feedback using one of the brainstorming techniques.
