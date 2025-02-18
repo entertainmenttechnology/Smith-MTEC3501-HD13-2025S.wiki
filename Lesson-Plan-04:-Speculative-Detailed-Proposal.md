@@ -9,9 +9,10 @@
 ## 🏆 Lesson Objectives  
 By the end of today’s session, students will:  
 1. **Refine their Speculative Detailed Proposal** with peer and instructor feedback.  
-2. **Structure milestones and issues in GitHub** for the March 10 presentation.  
+2. **Structure milestones and issues in GitHub** for the March 17 presentation.  
 3. **Upload their proposal to GitHub**, ensuring proper file structure and branch usage.  
 4. **Engage in structured peer feedback** using GitHub Issues and Discussions.  
+5. **Review the [Project Proposal Presentation Guide](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/04_Detailed_Speculative_Proposal/02-Presentation_Deliverables.md) and discuss deliverables.**  
 
 ---
 
@@ -22,6 +23,7 @@ By the end of today’s session, students will:
 ✅ Pin the [Milestone Assignment](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/03_ProjectTracking/03-Structuring_Milestones_for_Presentation.md).  
 ✅ Ensure the **GitHub Feedback Issue Template** is available in the shared repo.  
 ✅ Have a **sample GitHub workflow open** to screen-share.  
+✅ Share the [Project Proposal Presentation Guide](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/04_Detailed_Speculative_Proposal/02-Presentation_Deliverables.md).  
 
 ### **Student Preparation**  
 ✅ Have **Speculative Detailed Proposal** ready for discussion.  
@@ -34,21 +36,22 @@ By the end of today’s session, students will:
 ### **11:30 – 11:40 | Zoom Check-In & Orientation (10 min)**  
 - **Roundtable Discussion (1 min per student):**  
   - What’s the **biggest challenge** in your proposal?  
-  - Did you struggle to define the **Climax vs. LVP**?  
+  - Did you struggle to define the **Climax vs. Prototype Plan**?  
 - **Instructor clarifies today’s objectives:**  
   1. **Refining Proposals**  
   2. **Structuring GitHub Milestones & Issues**  
   3. **Uploading & Peer Reviewing via GitHub Issues**  
+  4. **Discussing Project Proposal Deliverables**  
 
 ---
 
-### **11:40 – 12:10 | Peer Feedback (30 min)**  
+### **11:40 – 12:10 | Peer Feedback & Proposal Refinement (30 min)**  
 📌 **Breakout Rooms (15 min)**  
 - Students **pair up or work in groups of 3** in breakout rooms.  
-- **Each student presents their Climax vs. LVP version (5 min each).**  
+- **Each student presents their Climax vs. Prototype Plan (5 min each).**  
 - **Peer provides 3 targeted pieces of feedback:**  
   1. **Clarity:** Does the proposal clearly define both versions?  
-  2. **Feasibility:** Is the LVP achievable within the semester?  
+  2. **Feasibility:** Is the prototype plan realistic for this semester?  
   3. **Unknowns:** Are there gaps or missing research areas?  
 
 📌 **Class Discussion (15 min)**  
@@ -64,14 +67,15 @@ By the end of today’s session, students will:
 📌 **Instructor Screen-Share:**  
 - Walk through the [Milestone Assignment](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/03_ProjectTracking/03-Structuring_Milestones_for_Presentation.md).  
 - Demonstrate breaking a project into **milestones & issues**.  
+- Introduce the [Project Proposal Presentation Guide](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/04_Detailed_Speculative_Proposal/02-Presentation_Deliverables.md) and review expectations.  
 
 📌 **Student Work Session:**  
-- **Define at least 3 major milestones** for March 10.  
+- **Define at least 3 major milestones** for March 17.  
 - **Create at least 5 issues** tied to milestones.  
 - **Link issues to appropriate branches.**  
 - **Instructor rotates through students to verify progress.**  
 
-✅ **Goal:** Each student has a **structured roadmap in GitHub**, tracking progress toward March 10.  
+✅ **Goal:** Each student has a **structured roadmap in GitHub**, tracking progress toward March 17.  
 
 ---
 
@@ -87,7 +91,7 @@ By the end of today’s session, students will:
 
 📌 **Step 2: Upload Proposal to GitHub (10 min)**  
 - Students **screen-share as they commit files** if needed.  
-- **Ensure all proposals are in the correct project folder.**  
+- **Ensure all proposals are in the correct project folder (Projects/[StudentName]/Proposal).**  
 - **Instructor helps troubleshoot GitHub branching and merging.**  
 
 📌 **Step 3: Issue Linking & Task Assignment (15 min)**  
@@ -129,4 +133,3 @@ This lesson reinforces key **GitHub tracking skills introduced earlier**, includ
 ✔ **Task Assignment:** Students track tasks using GitHub Issues.  
 ✔ **Feedback & Peer Review:** Students use **GitHub Issues & Discussions** for structured feedback.  
 
-🚀 **Next Steps:** Would you like me to set up the **Feedback Issue Template** inside the shared repo?  
