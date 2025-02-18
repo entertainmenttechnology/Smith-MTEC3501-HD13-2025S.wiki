@@ -34,6 +34,9 @@ By the end of today’s session, students will:
 
 ## 🕒 Lesson Breakdown  
 ### **11:30 – 11:40 | Zoom Check-In & Orientation (10 min)**  
+- **Fill Out an Issue that describes detailed speculative Issue.
+  - [Instructions for how to submit the proposal issue on GitHub](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/documents-Class/04_Detailed_Speculative_Proposal/01-Filling_Out_Speculative_Proposal_issue.md). 
+  - Show David B Student [Proposal](https://github.com/entertainmenttechnology/Smith-MTEC3501-HD13-2025S/blob/main/projects/David-Student/DBStudent-Clamorous%20ELF%20Detailed%20Speculative%20Proposal.md)
 - **Roundtable Discussion (1 min per student):**  
   - What’s the **biggest challenge** in your proposal?  
   - Did you struggle to define the **Climax vs. Prototype Plan**?  
