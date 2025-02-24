@@ -1,10 +1,15 @@
 # MTEC 3501 - Tentative Session Plan: Iterative Development, Time Management, and Project Board Review
 
-**Date:** [Insert Date]  
-**Class Focus:** Project Board Presentation, Iterative Development, and Time Management for the March 17 Presentation  
+**Date:** Session 5
+**Class Focus:** Project Board Presentation, Project Design, and Time Management for the March 17 Presentation  
+
+This class focusses on two different areas:
+1. Developing a project management plan using issues and timelines.  
+2. Continuing to develop the detailed proposal.  
+
 **Goals:**  
 - Ensure that each student has a fully developed project board with issues and milestones.
-- Understand how to use the five stages (Research-Design-Produce-Present-Assess) to guide iterative development.
+- Focus on the design phase of the project using insights from precedent research.
 - Develop a clear timeline and strategy to meet the deliverables for the March 17 presentation.
 - Document class activity using AI Assistant and transcription for improved records and feedback.
 
@@ -13,7 +18,7 @@
 ## 1. Zoom Setup and Introduction (15 minutes)
 - Open the Zoom session and ensure that all students are present.
 - Enable AI Assistant and transcription to document the session for later review.
-- Provide an overview of the class focus, emphasizing the importance of project boards, iterative development, and time management.
+- Provide an overview of the class focus, emphasizing the importance of project boards, iterative development, and focusing on the design phase.
 
 ---
 
@@ -31,16 +36,17 @@ Use the AI Assistant and transcription to document key feedback and observations
 
 ---
 
-## 3. Embedding Speculation into Research (30 minutes)
-- Discuss how to embed speculation as an initial step within the research phase.
-- Emphasize the importance of documenting initial ideas, assumptions, and questions before turning to external research.
+## 3. Project Design Focus (45 minutes)
+- Discuss the transition from research to the design phase.
+- Emphasize the importance of translating research findings and precedent insights into a concrete design plan.
+- Discuss the role of wireframes, sketches, flowcharts, and other design artifacts.
 
 **Activity:**
-- Students update their existing issues to include speculative questions and initial thoughts.
-- Encourage students to identify how speculation guides their overall research plan.
+- Students update their project boards to include detailed design tasks.
+- Students refine their design ideas based on feedback and research findings.
 
 **Transcription Note:**  
-Document key points from the discussion using AI Assistant.
+Document key design ideas, feedback, and insights using AI Assistant.
 
 ---
 
@@ -95,7 +101,7 @@ Document key feedback and suggestions using AI Assistant.
 ## 8. Wrap-Up and Next Steps (15 minutes)
 - Summarize key takeaways from today’s session.
 - Outline specific tasks for the coming week:
-  - Continue refining and executing tasks based on the timeline.
+  - Continue refining design tasks and executing them based on the timeline.
   - Document progress using the project board and issue tracking.
   - Prepare for the March 17 presentation by ensuring all deliverables are on track.
 
