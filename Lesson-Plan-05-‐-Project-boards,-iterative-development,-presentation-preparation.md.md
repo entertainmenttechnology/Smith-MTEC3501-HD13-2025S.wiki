@@ -15,10 +15,17 @@ This class focusses on two different areas:
 
 ---
 
-## 1. Zoom Setup and Introduction (15 minutes)
+## 0. Zoom Setup and Introduction (15 minutes)
 - Open the Zoom session and ensure that all students are present.
 - Enable AI Assistant and transcription to document the session for later review.
 - Provide an overview of the class focus, emphasizing the importance of project boards, iterative development, and focusing on the design phase.
+
+---
+## 1. Analyze the presentation task to ensure all milestones and issues are documented.
+- Open the Presentation task assignment document and develop a set of useful milestones.
+- Discuss iterative design based on the five stages of design. 
+- note the recursive nature of these materials so that one task can itself be broken down into the same stages.  
+- Speculate on meaningful milestones and issues, and generate a list.  
 
 ---
 
